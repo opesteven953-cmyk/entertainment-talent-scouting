@@ -1,1 +1,3 @@
 # Entertainment Talent Scouting
+
+This project implements a decentralized talent discovery and career management system. Scouts can register talented individuals with portfolio links and performance categories, schedule auditions with location details and notes, and track career progression through status updates. The contract maintains separate talent and audition records using Clarity maps, linking them through talent IDs. Only the original scout who discovered a talent can manage their profile and audition schedule. Status tracking includes both career development stages and placement outcomes, providing scouts with comprehensive talent pipeline management on-chain.
